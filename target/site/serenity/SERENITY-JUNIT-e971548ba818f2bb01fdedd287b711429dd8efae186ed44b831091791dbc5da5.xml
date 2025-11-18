@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><testsuite errors="0" failures="3" name="Realizar Pedidos en TPido" skipped="0" tests="3" time="24.15" timestamp="2025-11-16 07:48:10"><testcase name="Realizar pedidos con clientes registrados"><failure message="[Verificar que el mensaje mostrado sea el esperado] &#13;&#10;expected: &quot;Pedido registrado correctamente&quot;&#13;&#10; but was: &quot;Se guardó de manera correcta el Pedido con ID : 7&quot;" type="org.opentest4j.AssertionFailedError">[Verificar que el mensaje mostrado sea el esperado] &#13;
+expected: "Pedido registrado correctamente"&#13;
+ but was: "Se guardó de manera correcta el Pedido con ID : 7"</failure><system-err>[Verificar que el mensaje mostrado sea el esperado] &#13;
+expected: "Pedido registrado correctamente"&#13;
+ but was: "Se guardó de manera correcta el Pedido con ID : 7"&#13;
+pe.tpido.pedido.RealizarPedidoStep.verificarMensajeConfirmacion(RealizarPedidoStep.java:106)&#13;
+✽.el sistema muestra el mensaje de confirmación "Pedido registrado correctamente"(classpath:features/pedido/RealizarPedidos.feature:16)&#13;
+</system-err></testcase></testsuite>

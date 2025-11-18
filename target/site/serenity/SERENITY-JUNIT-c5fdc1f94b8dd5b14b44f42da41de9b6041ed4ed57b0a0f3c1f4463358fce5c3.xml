@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><testsuite errors="0" failures="5" name="Registrar Clientes en TPido" skipped="0" tests="5" time="38.46" timestamp="2025-11-16 07:47:31"><testcase name="Registrar clientes con diferentes datos"><failure message="[Verificar que el mensaje mostrado sea el esperado] &#13;&#10;expected: &quot;Usuario registrado correctamente&quot;&#13;&#10; but was: &quot;Se guardó de manera correcta el Cliente&quot;" type="org.opentest4j.AssertionFailedError">[Verificar que el mensaje mostrado sea el esperado] &#13;
+expected: "Usuario registrado correctamente"&#13;
+ but was: "Se guardó de manera correcta el Cliente"</failure><system-err>[Verificar que el mensaje mostrado sea el esperado] &#13;
+expected: "Usuario registrado correctamente"&#13;
+ but was: "Se guardó de manera correcta el Cliente"&#13;
+pe.tpido.usuario.registrar.RegistrarClienteStep.verificarMensaje(RegistrarClienteStep.java:111)&#13;
+✽.el sistema muestra el mensaje "Usuario registrado correctamente"(classpath:features/usuario/RegistrarClientes.feature:17)&#13;
+</system-err></testcase></testsuite>
